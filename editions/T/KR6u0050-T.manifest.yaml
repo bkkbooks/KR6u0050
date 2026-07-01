@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6u0050/T/v1
+canonical_location: https://kanripo.org/bkk/KR6u0050/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 觀經
+  identifiers:
+    krp: KR6u0050
+    cbeta: T85n2914
+    cbeta_old_id: T85n2914
+    authorityid: CA0004927
+    json_key: T2914
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2914.xml
+    old_id: T85n2914
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0050_000-T.yaml, hash: 'sha256:8960fa02b4cb2221fd99a01b3fcdff87696ba22c7031e4c275241f3733c00034'}
+  - {seq: 1, filename: KR6u0050_001-T.yaml, hash: 'sha256:5eda9ed54e0589f21ffee4bb96ddf9f5511c7ad5611de32f3ac97e9e5212543b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6u0050_000-T.markers.yaml, hash: 'sha256:695408456b0c90a60fcf8365f92c19e415f503e2474989b62651a21cb062ad49'}
+  - {seq: 1, role: markers, filename: assets/KR6u0050_001-T.markers.yaml, hash: 'sha256:bf33aad469c339d1d9f1889756b55273ae8333603ccc6e082f853bd831d6ad08'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0050_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2598
+  label: 佛說觀經
+  type: juan
+  level: 1
+hash: sha256:5ab127a0426b814bb9fa621a0901529bb233e222b954a28b5e01a7f78ff1ad33
